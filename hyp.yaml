@@ -1,0 +1,16 @@
+# ปิดอันที่ Roboflow มีแล้ว
+fliplr: 0.0
+flipud: 0.0
+degrees: 0.0
+shear: 0.0
+hsv_h: 0.0
+hsv_s: 0.0
+hsv_v: 0.0
+
+# เปิด augment ที่ Roboflow ไม่มี
+translate: 0.1   # ย้ายตำแหน่งวัตถุ
+scale: 0.5       # ย่อ/ขยาย
+mosaic: 1.0      # รวมภาพ 4 ภาพ
+mixup: 0.2       # ซ้อนภาพ 2 ภาพ
+copy_paste: 0.1  # วาง object จากอีกภาพ
+

@@ -1,0 +1,19 @@
+names:
+- carnation
+- gardenia augustar
+- gerbera
+- globe amaranth
+- ixora
+- lotus
+- orchid
+- rose
+nc: 8
+roboflow:
+  license: CC BY 4.0
+  project: flower_detection-uxptx
+  url: https://universe.roboflow.com/flowersdetection-rulra/flower_detection-uxptx/dataset/3
+  version: 3
+  workspace: flowersdetection-rulra
+test: ../test/images
+train: ../train/images
+val: ../valid/images
